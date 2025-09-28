@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Convert Pulsa - Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Convert Pulsa (Demo)</h1>
+
+    <form id="convertForm">
+      <label>Provider
+        <select id="provider" required></select>
+      </label>
+
+      <label>Nominal Pulsa (Rp)
+        <input id="nominal" type="number" placeholder="10000" required />
+      </label>
+
+      <label>Nomor Pengirim
+        <input id="senderNumber" type="text" placeholder="08xx..." required />
+      </label>
+
+      <label>Metode Payout
+        <select id="payoutMethod" required>
+          <option value="BCA">BCA</option>
+          <option value="BRI">BRI</option>
+          <option value="Mandiri">Mandiri</option>
+          <option value="Dana">Dana</option>
+          <option value="Gopay">Gopay</option>
+          <option value="OVO">OVO</option>
+        </select>
+      </label>
+
+      <label>Nama Rekening / Nama Akun
+        <input id="payoutName" type="text" placeholder="Nama Anda" required />
+      </label>
+
+      <label>Nomor Rekening / Akun
+        <input id="payoutAccount" type="text" placeholder="1234567890 / 0898..." required />
+      </label>
+
+      <div class="calc" id="calcBox">Payout estimasi: - </div>
+
+      <button type="submit" class="btn-primary">Proses</button>
+    </form>
+
+    <section id="result"></section>
+
+    <hr/>
+    <section>
+      <h2>Semua Order (Demo: tidak ada login)</h2>
+      <button id="refreshOrders" class="btn-secondary">Refresh daftar order</button>
+      <pre id="ordersList">-</pre>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
